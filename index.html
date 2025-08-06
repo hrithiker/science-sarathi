@@ -1344,25 +1344,39 @@
     <!-- Scroll Top -->
     <button id="scrollTopBtn" class="scroll-top-btn">↑</button>
 
-    <!-- Pop-up message for internships -->
-    <div class="modal fade" id="internshipModal" tabindex="-1" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-md">
-            <div class="modal-content">
-                <!-- Modal Header with Close Button -->
-                <!-- <div class="modal-header">
-                    <button type="button" class="btn btn-sm btn-danger rounded-circle" data-bs-dismiss="modal"
-                        aria-label="Close" style="width: 30px; height: 30px; position: absolute; top: 5px; right: 5px;">
-                        &times;
-                    </button>
-                </div> -->
-                <!-- Modal Body with Image -->
-                <div class="modal-body p-0">
-                    <img src="/images/summer_internship_flyer.jpg" class="img-fluid w-100"
-                        alt="Summer Internship Flyer">
-                </div>
+   <!-- Pop-up message for internships -->
+<div class="modal fade" id="internshipModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-md">
+        <div class="modal-content position-relative">
+
+            <!-- Custom Circular Close Button -->
+            <button type="button" class="position-absolute d-flex justify-content-center align-items-center"
+                data-bs-dismiss="modal" aria-label="Close"
+                style="
+                    top: 10px;
+                    right: 10px;
+                    width: 32px;
+                    height: 32px;
+                    border-radius: 50%;
+                    background-color: red;
+                    color: white;
+                    font-size: 24px; /* Increased from 20px */
+                    font-weight: 700;
+                    border: none;
+                    z-index: 10;
+                    cursor: pointer;
+                ">
+                &times;
+            </button>
+
+            <!-- Modal Body with Image -->
+            <div class="modal-body p-0">
+                <img src="/images/summer_internship_flyer.jpg" class="img-fluid w-100" alt="Summer Internship Flyer">
             </div>
         </div>
     </div>
+</div>
+
 
 
     <!-- Modal
